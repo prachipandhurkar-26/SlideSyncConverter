@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF; /* White background */
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #970747; /* Dark Pink for the header */
+    color: white;
+}
+
+
+header .logo h1 {
+    margin: 0;
+    color: #FFFFFF; /* White text for the logo */
+}
+
+
+nav ul {
+    list-style: none;
+}
+
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+ncolor: #970747; /* Dark Pink text */
+padding: 15px 30px;
+border-radius: 5px;
+text-decoration: none;
+font-weight: bold;
+border: 2px solid #970747;
+cursor: pointer;
+transition: all 0.3s ease;
+}
+
+
+#cta-button:hover {
+background-color: #970747; /* Dark Pink on hover */
+color: #FFFFFF; /* White text on hover */
+}
+
+
+.upload-options {
+padding: 50px 20px;
+max-width: 1200px;
+margin: 0 auto;
+background-color: white;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.upload-options h3 {
+text-align: center;
+margin-bottom: 40px;
+font-size: 2rem;
+color: #970747; /* Dark Pink heading */
+}
+
+
+.upload-grid {
+display: flex;
+flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+
+.upload-option {
+    text-align: center;
+    margin-bottom: 40px;
+    width: 30%;
+    padding: 10px;
+}
+
+
+.upload-option h4 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #970747; /* Dark Pink for option headings */
+}
+
+
+.upload-option p {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+
+.converter-img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+
+.upload-button {
+    background-color: #970747; /* Dark Pink button */
+    color: #FFFFFF; /* White text */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+.upload-button:hover {
+    background-color: #FFFFFF; /* White on hover */
+    color: #970747; /* Dark Pink text */
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #970747; /* Dark Pink footer */
+    color: white;
+    margin-top: 40px;
+}av ul li a {
+    color: #FFFFFF; /* White for navigation links */
+    text-decoration: none;
+}
+
+
+.hero-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #970747; /* Dark Pink for the hero section */
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+
+.hero-section:hover {
+    background-color: #FFFFFF; /* White on hover */
+    color: #970747; /* Dark Pink for text on hover */
+}
+
+
+.hero-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+
+.hero-section p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+
+#cta-button {
+    background-color: #FFFFFF; /* White button */
